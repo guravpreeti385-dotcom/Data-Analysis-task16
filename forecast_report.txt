@@ -1,0 +1,48 @@
+TASK 16 – TIME SERIES FORECASTING REPORT
+
+Dataset: Store Sales Forecasting Dataset  
+Tool Used: Python (pandas, matplotlib, statsmodels, sklearn)
+
+Objective:
+The objective of this task was to analyze historical sales data, identify trends and seasonality, and forecast future sales using time series forecasting techniques.
+
+Data Preparation:
+- The dataset was loaded and the date column was converted into datetime format.
+- Sales data was aggregated on a monthly basis for better trend visibility.
+- The dataset was sorted chronologically to maintain time order.
+- A rolling mean (3-period window) was applied to smooth fluctuations and detect seasonality.
+
+Trend & Seasonality Analysis:
+- The sales trend shows a consistent pattern over time.
+- Rolling mean analysis indicates mild seasonal fluctuations.
+- No major structural breaks were observed in the time series.
+
+Train-Test Split:
+- The dataset was split using an 80% training and 20% testing ratio.
+- The split was time-based (no shuffling) to maintain forecasting integrity.
+- This ensures that future data does not influence model training.
+
+Model Applied:
+- Exponential Smoothing (Additive Trend) was used for forecasting.
+- The model captures the overall trend effectively.
+- Forecast values were generated for the test period.
+
+Model Evaluation:
+- MAE (Mean Absolute Error) was calculated to measure average forecast error.
+- MAPE (Mean Absolute Percentage Error) was calculated to measure percentage accuracy.
+- The model shows acceptable forecasting accuracy for short-term planning.
+
+Results:
+- The forecast follows the overall direction of actual sales.
+- Prediction errors remain within a reasonable range.
+- The model is suitable for short-term demand forecasting.
+
+Business Impact:
+Time series forecasting enables:
+- Better inventory management
+- Improved demand planning
+- Financial forecasting
+- Strategic business decision-making
+
+Conclusion:
+The Exponential Smoothing model successfully captured sales trends and generated reliable short-term forecasts. Time-based train-test splitting ensured realistic evaluation. The model can be further improved using seasonal models or advanced techniques such as SARIMA for enhanced accuracy.
